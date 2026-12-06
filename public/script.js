@@ -28,7 +28,7 @@ function renderFooter() {
   const footer = $("appFooter");
   if (!footer) return;
 
-  footer.innerHTML = `© ${new Date().getFullYear()} Todos los derechos reservados - Diseño y Programación realizado por <a href="https://www.linkedin.com/in/l-montenegro/" target="_blank" rel="noopener noreferrer">Lucas Montenegro</a> ® • BUILT WITH PYTHON, FASTAPI, JAVASCRIPT & CHART.JS • Deployed on Vercel ®`;
+  footer.innerHTML = `<span class="text-cyber-gold">©</span> ${new Date().getFullYear()} Todos los derechos reservados • BUILT WITH PYTHON, FASTAPI, JAVASCRIPT & CHART.JS • Deployed on Vercel ®`;
 }
 
 function normalizeExpression(expr) {
